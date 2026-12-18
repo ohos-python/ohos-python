@@ -34,7 +34,7 @@
  	linux*) MACHDEP="linux";;
  	cygwin*) MACHDEP="cygwin";;
  	darwin*) MACHDEP="darwin";;
-@@ -1252,6 +1263,26 @@
+@@ -1256,6 +1267,26 @@
  fi
  rm -f conftest.c conftest.out
  

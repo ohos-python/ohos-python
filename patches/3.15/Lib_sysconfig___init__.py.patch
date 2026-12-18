@@ -1,6 +1,6 @@
 --- a/Lib/sysconfig/__init__.py
 +++ b/Lib/sysconfig/__init__.py
-@@ -711,6 +711,9 @@
+@@ -712,6 +712,9 @@
              "i686": "x86",
              "x86_64": "x86_64",
          }[machine]

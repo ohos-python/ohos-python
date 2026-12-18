@@ -1,6 +1,6 @@
 --- a/configure.ac
 +++ b/configure.ac
-@@ -330,6 +330,9 @@
+@@ -352,6 +352,9 @@
  	*-*-linux-android*)
  		ac_sys_system=Linux-android
  		;;
@@ -10,7 +10,7 @@
  	*-*-linux*)
  		ac_sys_system=Linux
  		;;
-@@ -361,7 +364,14 @@
+@@ -383,7 +386,14 @@
  	esac
  	ac_sys_release=
      else
@@ -26,7 +26,7 @@
  	if test "$ac_sys_system" = "AIX" \
  	-o "$ac_sys_system" = "UnixWare" -o "$ac_sys_system" = "OpenUNIX"; then
  		ac_sys_release=`uname -v`
-@@ -379,6 +389,7 @@
+@@ -401,6 +411,7 @@
  	aix*) MACHDEP="aix";;
  	freebsd*) MACHDEP="freebsd";;
  	linux-android*) MACHDEP="android";;
@@ -34,7 +34,7 @@
  	linux*) MACHDEP="linux";;
  	cygwin*) MACHDEP="cygwin";;
  	darwin*) MACHDEP="darwin";;
-@@ -1320,6 +1331,26 @@
+@@ -1342,6 +1353,26 @@
  fi
  rm -f conftest.c conftest.out
  

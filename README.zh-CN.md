@@ -38,10 +38,10 @@ docker run -dit --name ohos \
 docker exec -it ohos sh
 
 ./build.sh                         # 五个普通版本，以及 3.14t、3.15t 和 3.16t
-./build.sh 3.15.0                  # 只构建 3.15 普通版
-./build.sh 3.15.0+freethreaded     # 只构建 3.15 free-threaded 版
+./build.sh 3.15.3                  # 只构建 3.15 普通版
+./build.sh 3.15.3+freethreaded     # 只构建 3.15 free-threaded 版
 ./build.sh 3.16.0a2                # 只构建 3.16 预览普通版
-./build.sh 3.15.0 --skip-deps      # 重复构建普通版时不重新编译依赖
+./build.sh 3.15.3 --skip-deps      # 重复构建普通版时不重新编译依赖
 ```
 
 第三方依赖只编译一次到 `.deps/`，由所有 Python 版本和变体共享。产物位于 `dist/`。
