@@ -8,13 +8,11 @@ Standalone CPython builds for OpenHarmony, similar in spirit to [astral-sh/pytho
 
 ## Download and install
 
-For example, CPython 3.15.0:
+Download the archive ending in `-install_only.tar.gz` for your desired Python version from [GitHub Releases](https://github.com/ohos-python/ohos-python/releases). For a free-threaded build, choose an archive with `freethreaded` in its name. Users in mainland China can also use the [AtomGit releases page](https://atomgit.com/ohos-python/ohos-python/releases).
+
+After downloading, extract the archive and add Python to your PATH:
 
 ```sh
-curl -fLO https://github.com/ohos-python/ohos-python/releases/download/20261126/cpython-3.15.0%2B20261126-aarch64-unknown-linux-ohos-install_only.tar.gz
-# Users in mainland China can use the AtomGit mirror for faster downloads:
-# curl -fLO https://atomgit.com/ohos-python/ohos-python/releases/download/20261126/cpython-3.15.0%2B20261126-aarch64-unknown-linux-ohos-install_only.tar.gz
-
 tar -zxf cpython-*.tar.gz -C "$HOME"
 export PATH="$HOME/python/bin:$PATH"
 python3 --version

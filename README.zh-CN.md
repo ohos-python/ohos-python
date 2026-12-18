@@ -8,13 +8,11 @@
 
 ## 下载与安装
 
-以 CPython 3.15.0 为例：
+从 [GitHub 发布页](https://github.com/ohos-python/ohos-python/releases)下载所需 Python 版本对应的、文件名以 `-install_only.tar.gz` 结尾的制品。如需 free-threaded 版本，请选择文件名中带有 `freethreaded` 的制品。中国大陆用户也可以从 [AtomGit 发布页](https://atomgit.com/ohos-python/ohos-python/releases)下载。
+
+下载完成后，解压并将 Python 加入 PATH：
 
 ```sh
-curl -fLO https://github.com/ohos-python/ohos-python/releases/download/20261126/cpython-3.15.0%2B20261126-aarch64-unknown-linux-ohos-install_only.tar.gz
-# 中国大陆用户可使用 AtomGit 镜像加速下载：
-# curl -fLO https://atomgit.com/ohos-python/ohos-python/releases/download/20261126/cpython-3.15.0%2B20261126-aarch64-unknown-linux-ohos-install_only.tar.gz
-
 tar -zxf cpython-*.tar.gz -C "$HOME"
 export PATH="$HOME/python/bin:$PATH"
 python3 --version
